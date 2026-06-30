@@ -13,7 +13,7 @@ import {
 import { cn } from "@/lib/utils";
 
 const navItems = [
-  { lable: "Home", href: "/" },
+  { lable: "Library", href: "/" },
   { lable: "Add New", href: "/books/new" },
 ];
 
